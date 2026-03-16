@@ -1,0 +1,19 @@
+# Build tools (large binaries)
+arm-gnu-toolchain-*/
+make-3.81.exe
+
+# SDK & SoftDevice (large archives)
+Device/
+
+# Build outputs
+*.hex
+*.bin
+*.elf
+*.map
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+.env
